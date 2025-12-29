@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Prototype Quest",
+    "slug": "prototype-quest"
+  },
+  "itemCategories": [
+    {
+      "id": "weapons",
+      "name": "Weapons"
+    },
+    {
+      "id": "key_items",
+      "name": "Key Items"
+    },
+    {
+      "id": "consumables",
+      "name": "Consumables"
+    },
+    {
+      "id": "collectibles",
+      "name": "Collectibles"
+    }
+  ],
+  "items": {
+    "iron_sword": {
+      "id": "iron_sword",
+      "name": "Iron Sword",
+      "categoryId": "weapons",
+      "type": "unique",
+      "description": "A rusty but reliable blade."
+    },
+    "bomb_bag": {
+      "id": "bomb_bag",
+      "name": "Bomb Bag",
+      "categoryId": "key_items",
+      "type": "capped",
+      "maxCapacity": 20,
+      "description": "Holds up to 20 bombs. You can find extra bags, but you can never hold more than 20 at once."
+    },
+    "health_potion": {
+      "id": "health_potion",
+      "name": "Health Potion",
+      "categoryId": "consumables",
+      "type": "uncapped",
+      "description": "Restores 50 HP. You can carry as many as you can find."
+    },
+    "gold_coin": {
+      "id": "gold_coin",
+      "name": "Gold Coin",
+      "categoryId": "collectibles",
+      "type": "uncapped",
+      "description": "Currency used in shops."
+    }
+  },
+  "walkthrough": [
+    {
+      "id": "chapter_1",
+      "title": "Chapter 1: The Beginning",
+      "cards": [
+        {
+          "id": "start_room",
+          "title": "Waking Up",
+          "content": "You wake up in a dark room. There is a chest in the corner.",
+          "items": [
+            { "itemId": "iron_sword", "quantity": 1 },
+            { "itemId": "health_potion", "quantity": 2 }
+          ]
+        },
+        {
+          "id": "corridor",
+          "title": "The Long Hallway",
+          "content": "A long hallway with scattered debris.",
+          "items": [
+             { "itemId": "gold_coin", "quantity": 5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter_2",
+      "title": "Chapter 2: The Armory",
+      "cards": [
+        {
+          "id": "armory_shelf",
+          "title": "Hidden Shelf",
+          "content": "Behind the boxes, you find a hidden stash.",
+          "items": [
+            { "itemId": "bomb_bag", "quantity": 20 },
+            { "itemId": "health_potion", "quantity": 1 }
+          ]
+        },
+        {
+          "id": "boss_reward",
+          "title": "Defeating the Guard",
+          "content": "The guard drops his equipment upon defeat.",
+          "tags": ["boss"],
+          "items": [
+             { "itemId": "iron_sword", "quantity": 1 }, 
+             { "itemId": "gold_coin", "quantity": 50 }
+          ]
+        }
+      ]
+    }
+  ]
+}
