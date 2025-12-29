@@ -73,6 +73,13 @@
           "items": [
              { "itemId": "gold_coin", "quantity": 5 }
           ]
+        },
+        {
+          "id": "debug_room",
+          "title": "The Glitch Room (Sanitization Test)",
+          "tags": ["missable"],
+          "content": "# Sanitization Test\n\n### 1. Allowed Formatting\nThis section **should be visible**.\nWe expect *italics*, **bold**, and `code blocks` to render perfectly.\n\n- List item A\n- List item B\n\n---\n\n### 2. Restricted Elements (Should be stripped)\n**A Link:** [Click Me](http://google.com)\n(The link should be gone or unclickable)\n\n**An Image:**\n![Test Image](https://via.placeholder.com/150)\n(The image should not load)\n\n### 3. Malicious Attacks (Must be neutralized)\n**Script Injection:**\n<script>alert('Your site is hacked!');</script>\n\n**Image OnError Attack:**\n<img src=\"x\" onerror=\"alert('XSS Attack Successful!')\">\n\n**Link Javascript Attack:**\n<a href=\"javascript:alert('XSS')\">Click here for free items</a>",
+          "items": []
         }
       ]
     },
