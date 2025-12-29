@@ -34,7 +34,7 @@
       "name": "Bomb Bag",
       "categoryId": "key_items",
       "type": "capped",
-      "maxCapacity": 20,
+      "maxCount": 20,
       "description": "Holds up to 20 bombs. You can find extra bags, but you can never hold more than 20 at once."
     },
     "health_potion": {
